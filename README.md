@@ -22,6 +22,8 @@ Ask Claude to "audit my project": the `audit` skill runs the whole flow below.
 
 ## Install
 
+If you already use the [Intelligenza Umana marketplace](https://github.com/Intelligenza-Umana/iu-marketplace#add-the-marketplace), run `claude plugin install spring-security-advisor@intelligenza-umana` to install this plugin from the shared catalog.
+
 ```bash
 claude plugin marketplace add Intelligenza-Umana/iu-spring-security-advisor
 claude plugin install spring-security-advisor@spring-security-advisor
