@@ -1,5 +1,7 @@
 # Changelog
 
+Documentation: added a beginner-friendly FAQ entry explaining why a high score does not guarantee security and why medium-confidence findings need review.
+
 Project attribution: identified as an Intelligenza Umana project in the README.
 
 Documentation update: corrected repository links and clarified the working directory for CLI examples.
