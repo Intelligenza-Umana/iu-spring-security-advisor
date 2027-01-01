@@ -150,6 +150,16 @@ The JSON output of these commands is stable from 1.0: fields are only added.
 - The checklist answers come from the model reading your code; the script limits what an answer can do to the score, it does not make the reading objective.
 - Rules follow the Spring Security 7.0 reference; behavior in older versions can differ. The scanner warns when it detects Spring Boot 2.x.
 
+## FAQ
+
+### A project scored 95/100. Is it secure?
+
+No. The score measures only what the audit checked: the 23 pattern-based rules and the 31 checklist items. For a fictional example, a small shop project can score 95/100 while an order page returns any customer's order without checking ownership, because no checklist item covered that behavior. The result can also be *provisional* when coverage is low, and the audit does not look for CVEs, run the application or inspect infrastructure. A high score summarizes how the project performed on the checks that ran. Review the individual findings and the audit's coverage before drawing conclusions. See [Limits](#limits): the score is a review aid, not a certificate.
+
+### Why does a medium-confidence finding need review?
+
+Medium confidence marks a heuristic: the scanner matched a pattern that often signals a problem but cannot understand intent or context. In a fictional example, SEC019 fires when `MessageDigest.getInstance("SHA-1")` appears in a file that also mentions `password`, but the digest may be used to build a cache key rather than to store passwords. Read the surrounding code and either keep the finding as a real issue or dismiss it with the reason. These findings are "risk to evaluate", never "certain bug"; checklist answers likewise come from reading the code, not from an objective proof.
+
 ## Roadmap
 
 - `advise`: choosing between sessions, your own JWT, an OAuth2 resource server or an identity provider.
