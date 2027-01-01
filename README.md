@@ -154,7 +154,7 @@ The JSON output of these commands is stable from 1.0: fields are only added.
 
 ### A project scored 95/100. Is it secure?
 
-No. The score measures only what the audit checked: the 23 pattern-based rules and the 31 checklist items. For a fictional example, a small shop project can score 95/100 while an order page returns any customer's order without checking ownership, because no checklist item covered that behavior. The result can also be *provisional* when coverage is low, and the audit does not look for CVEs, run the application or inspect infrastructure. A high score means "none of the checked items found a problem", not "there is no vulnerability". See [Limits](#limits): the score is a review aid, not a certificate.
+No. The score measures only what the audit checked: the 23 pattern-based rules and the 31 checklist items. For a fictional example, a small shop project can score 95/100 while an order page returns any customer's order without checking ownership, because no checklist item covered that behavior. The result can also be *provisional* when coverage is low, and the audit does not look for CVEs, run the application or inspect infrastructure. A high score summarizes how the project performed on the checks that ran. Review the individual findings and the audit's coverage before drawing conclusions. See [Limits](#limits): the score is a review aid, not a certificate.
 
 ### Why does a medium-confidence finding need review?
 
